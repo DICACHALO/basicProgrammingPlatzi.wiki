@@ -12,13 +12,21 @@ Atributo o propiedad: variables internas que almacenan valores.
 Usar inspeccionar elemento/consola para ver los diferentes atributos:
 
 `<script type="text/javascript">`
+
     `var ruta = window.location;`
+
     `console.log(ruta); `
+
     `console.log(window);`
+
     `console.log(console);`
+
     `console.log(navigator);`
+
     `console.log(document);`
+
     `document.write("Estás en: " + ruta);`
+
  `</script>`
 
 > Recuerda:
