@@ -29,7 +29,10 @@ Usar inspeccionar elemento/consola para ver los diferentes atributos:
 
  `</script>`
 
+
 > Recuerda:
+
+* Los paréntesis siempre aparecen cuando necesito invocar una función y por dentro coloco el parámetro. Por ejemplo, `write` es una función del objeto `document`. (_Escribe este mensaje en el documento_).
 
 * Las únicas etiquetas que deben ir a la misma altura de la etiqueta html es head y body
  
