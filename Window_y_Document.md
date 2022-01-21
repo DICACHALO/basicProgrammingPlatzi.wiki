@@ -15,7 +15,7 @@ Usar inspeccionar elemento/consola para ver los diferentes atributos:
 
     `var ruta = window.location;`
 
-    `console.log(ruta); `
+    `console.log(ruta);`
 
     `console.log(window);`
 
