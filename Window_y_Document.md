@@ -7,6 +7,20 @@ Métodos: funciones dentro de un objeto.
 
 Atributo o propiedad: variables internas que almacenan valores.
 
+💻 console.log() nos permite imprimir un mensaje en el navegador, permite ejecutar un proceso de depuración mucho más fácil.
+
+Usar inspeccionar elemento/consola para ver los diferentes atributos:
+
+`<script type="text/javascript">`
+    `var ruta = window.location;`
+    `console.log(ruta); `
+    `console.log(window);`
+    `console.log(console);`
+    `console.log(navigator);`
+    `console.log(document);`
+    `document.write("Estás en: " + ruta);`
+ `</script>`
+
 > Recuerda:
 
 * Las únicas etiquetas que deben ir a la misma altura de la etiqueta html es head y body
@@ -15,3 +29,7 @@ Atributo o propiedad: variables internas que almacenan valores.
  
 * Cuándo quieres depurar un programa puedes usar console.log para ver mensajes en la consola
 ***
+
+Más información en:
+
+https://developer.mozilla.org/en-US/docs/Web/API/Console
